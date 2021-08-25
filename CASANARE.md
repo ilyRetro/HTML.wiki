@@ -70,5 +70,4 @@ Tiene aproximadamente 300.000 habitantes con un grupo bien representativo de ind
 El casanareño es experto artesano cazador y pescador; se destaca por las construcciones de caney y es tradicionalista al celebrar fiestas religiosas como la Semana Santa, la fiesta de Santa Rita, el día de la Santa Cruz y la Navidad. 
 Dentro de sus expresiones culturales se encuentran el festival del coleo y el baile del joropo.
 
-
 ***
