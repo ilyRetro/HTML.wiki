@@ -2,7 +2,7 @@ Bienvenido a mi pagina web, acá encontraras algunas de las comidas típicas del
 
 ***
 
-**Comidas típicas.**
+**COMIDAS TÍPICAS.**
 
 GOFIOS: Son una antigua tradición en la vertiente indígena llanera, son amasijos de maíz tostado y molido que acompaña al llanero en las largas jornadas en la llanura.  Las harinas de maíz o de yuca hidratadas con agua y saborizadas con miel o ají, constituían el alimento básico de la dieta alimentaria de las comunidades indígenas de la selva.  Los Gofios se tornan criollos con la panela traída por los españoles.   Como preparación básica permite distintas variantes y también puede hacerse con maíz cocido, maíz en chócolo, maíz amarillo o maíz blanco entre otros.
 
@@ -41,7 +41,7 @@ La distancia entre la capital del departamento, Yopal, y la capital de Colombia,
 
 ***
 
-**Bailes Típicos.**
+**BAILES TÍPICOS.**
 
 El llanero tiene como baile regional al joropo, danza que lo identifica porque en ella están su individualismo, creatividad, fortaleza, libertad, elegancia, orgullo, machismo (la mujer no zapatea y dócilmente lo sigue), y galantería.
 
@@ -58,7 +58,7 @@ La mujer sin zapatear sigue al hombre, lista a dar vuelta por el lado que la lle
 
 ***
 
-**Fauna Y Flora.**
+**FAUNA Y FLORA.**
 
 Región de hermosos paisajes, de gran variedad de fauna y flora y tierra muy rica en oro negro y gas. 
 En 1973 se creó la Intendencia Nacional de Casanare separándola del territorio del departamento de Boyacá. En 1991 adquirió la categoría de departamento.
